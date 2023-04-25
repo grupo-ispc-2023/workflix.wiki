@@ -14,5 +14,5 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 **6.** Gómez Mariela: Encargada de recopilar y consolidar información para dejar registro de ceremonias, roles, avances de tareas, dailys en wiki
 
-**7. ** Delgado Marcelo: Define Dashboard y avances, estructura para mostrar las cards en la home y jerarquía de usuarios. 
+**7.** Delgado Marcelo: Define Dashboard y avances, estructura para mostrar las cards en la home y jerarquía de usuarios. 
 
