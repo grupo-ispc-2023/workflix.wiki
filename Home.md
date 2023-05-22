@@ -8,9 +8,9 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 **3.** LORENTI, Valentino Javier y DÍAZ, Yandira Sel : Definenen diseño del Dashboard en Figma
 
-**4.** DÍAZ, Yandira Sel: Define formularios de Perfil del usuario una vez logueado para que rellene sus datos foto perfil servicios etc
+**4.** DÍAZ, Yandira Sel: Agrega perfil usuario, logueado y datos foto perfil servicios.
 
-**5.** López Erick: Define el Backend en Python y Django
+**5.** López Erick: Define el Backend en Python y Djang.
 
 **6.** Gómez Mariela: Encargada de recopilar y consolidar información para dejar registro de ceremonias, roles, avances de tareas, dailys en wiki
 
