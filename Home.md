@@ -40,7 +40,7 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 # Reportes Scrum Master 17 de Mayo 
 
-Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea, encargados de realizarla y su respectivo Issue en Github. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
 
 **1.** Se realiza muestra y avances de proyectos, se re asignan tareas de usuarios.
 
