@@ -54,6 +54,8 @@ Interfaz, es decir el diseño de las entradas y salidas de datos.
 **5.** Se especifica el diseño del Sistema, utilizando para definir la Estructura
 de datos; los Diagramas de Clase y Diagramas de Objetos. 
 
+**6.** Se implementan ramas individuales de los distintos integrantes del grupo para observar mejores avances. 
+
 
 
 
