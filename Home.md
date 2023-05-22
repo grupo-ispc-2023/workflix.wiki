@@ -38,5 +38,23 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 **8.** Se informa desvinculación de integrante Ceballos, Elías. 
 
 
+# Reportes Scrum Master 17 de Mayo 
+
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea, encargados de realizarla y su respectivo Issue en Github. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+
+**1.** Se realiza muestra y avances de proyectos, se re asignan tareas de usuarios.
+
+**2.** Modelo de Implantación de usuario, se define qué procesos serán automatizados y la
+Interfaz, es decir el diseño de las entradas y salidas de datos. 
+
+**3.** Se define especificar las características de un sistema antes de realizar la codificación
+
+**4.** Se elabora un Diagrama de Entidad-Relación, componentes del mismo y sus relaciones.
+
+**5.** Se especifica el diseño del Sistema, utilizando para definir la Estructura
+de datos; los Diagramas de Clase y Diagramas de Objetos. 
+
+
+
 
 
