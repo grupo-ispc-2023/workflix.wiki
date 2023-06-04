@@ -56,6 +56,17 @@ de datos; los Diagramas de Clase y Diagramas de Objetos.
 
 **6.** Se implementan ramas individuales de los distintos integrantes del grupo para observar mejores avances. 
 
+# Reportes Scrum Master 02 de Junio 
+
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+
+**1.** Se muestran avances, se debate sobre nuevas implementaciones de componentes para el fron end con Angular. 
+
+**2.** Se inicia retrospective: Se seleccionan temas que presentan problemáticas: Python, errores de funcionales (makemigrations) y ejecución con algunos integrantes del grupo desde su pc local, errores de compilación, conflictos persistentes: errores de path, errores desde la terminal con visual code, no así desde el virtual donde si se logra ejecutar servidor, se planeta sobre servidores diferentes, uno de angular y otro de django, uno envía información y el otro recibe y viceversa, dudas para saber cómo llegar a conectar ambas Apis. 
+ 
+**3.** Se logra conexión con bases de datos, se incorporan clases para los modelos y futura conexión con RestFramework y Cors.
+
+**4** Se informan desvinculaciones de tres integrantes: ACUÑA, Natalin, CEBALLOS, Elías Rey, CALIGIURI, Andrea
 
 
 
