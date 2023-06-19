@@ -35,7 +35,7 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 **7.** Delgado Marcelo: Define estructura para mostrar las cards en la home y jerarquía de usuarios. 
 
-**8.** Se informa desvinculación de integrante Ceballos, Elías. 
+**8.** Se informa desvinculación de integrantes Ceballos, Elías, Acuña Natalin, Caligiuri Andrea
 
 
 # Reportes Scrum Master 17 de Mayo 
