@@ -69,5 +69,29 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 **4** Se informan desvinculaciones de tres integrantes: ACUÑA, Natalin, CEBALLOS, Elías Rey, CALIGIURI, Andrea
 
 
+# Reportes Scrum Master 16 de Junio 
+
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+
+**1.** Se implementa código para el tema de los usuarios y token del lado de django, quedando funcional 
+
+**2.**  Se implementa funcionalidad base de datos en PHPMysql
+ 
+**3.** Se logra conexión con bases de datos, se incorporan modificaciones y registros de clases para los modelos funcional con RestFramework y Cors.
+
+**4** Se implementó funcionalidad y cambios, tanto del back como front el registro, login, perfil, logout. 
+
+**5** Se define funcionalidad componente ventas, mejoras del formulario de crear servicio, queda dividido para visualización del usuario admin y el normal, se agregó ventas al dashboard admin. 
+
+**6** Se implementó mejoras en diseño, sección tarjetas dinámicas re diseñadas. 
+
+**7** Cambios futuros a implementar: mejoras en diseño front, visualización, accesibilidad web
+
+**8** Aplicación corriendo en la IP 190.96.112.66 
+
+
+
+
+
 
 
