@@ -87,7 +87,7 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 **7** Cambios futuros a implementar: mejoras en diseño front, visualización, accesibilidad web
 
-**8** Aplicación corriendo en la IP 190.96.112.66 
+**8** Aplicación corriendo en workflix.com.ar
 
 
 
