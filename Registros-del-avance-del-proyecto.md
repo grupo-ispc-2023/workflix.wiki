@@ -1,6 +1,3 @@
-VER VIDEO PRESENTACION DEL PROYECTO
-[![Alt text](https://img.youtube.com/vi/jUMIulBh0PM/0.jpg)](https://www.youtube.com/watch?v= jUMIulBh0PM)
-
 # Reportes Scrum Master 24 de Abril 
 
 Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea, encargados de realizarla y su respectivo Issue en Github. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
@@ -92,10 +89,8 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 **8** Aplicación corriendo en workflix.com.ar
 
-VER VIDEO PRESENTACION DEL PROYECTO
-[![Alt text](https://img.youtube.com/vi/jUMIulBh0PM/0.jpg)](https://www.youtube.com/watch?v= jUMIulBh0PM)
-
-
+VER VIDEO PRESENTACION DEL PROYECTO [hacer click en link abajo]
+[![Alt text](https://i.imgur.com/GDiLV9I.jpeg)](https://www.youtube.com/watch?v= jUMIulBh0PM)
 
 
 
