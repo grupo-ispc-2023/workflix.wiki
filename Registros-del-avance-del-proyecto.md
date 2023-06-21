@@ -89,7 +89,7 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 **8** Aplicación corriendo en workflix.com.ar
 
-VER VIDEO PRESENTACION DEL PROYECTO [hacer click en link abajo]
+VER VIDEO PRESENTACION DEL PROYECTO
 [![Alt text](https://i.imgur.com/GDiLV9I.jpeg)](https://www.youtube.com/watch?v=jUMIulBh0PM)
 
 
