@@ -1,6 +1,6 @@
 # Reportes Scrum Master 24 de Abril 
 
-Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea, encargados de realizarla y su respectivo Issue en Github. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea, encargados de realizarla y su respectivo Issue en Github. Se actualiza documento IEEE 830. 
 
 **1.** GIMÉNEZ, Diego Fabián: Se va a encargar de los Formularios Reactivos y Autenticaciones
 
@@ -19,7 +19,7 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 # Reportes Scrum Master 10 de Mayo 
 
-Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea, encargados de realizarla y su respectivo Issue en Github. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea, encargados de realizarla y su respectivo Issue en Github. Se actualiza documento IEEE 830. 
 
 **1.** GIMÉNEZ, Diego Fabián: Se realizó Formularios Reactivos y Autenticaciones, agrega más componentes
 
@@ -40,7 +40,7 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 # Reportes Scrum Master 17 de Mayo 
 
-Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. 
 
 **1.** Se realiza muestra y avances de proyectos, se re asignan tareas de usuarios.
 
@@ -58,7 +58,7 @@ de datos; los Diagramas de Clase y Diagramas de Objetos.
 
 # Reportes Scrum Master 02 de Junio 
 
-Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. 
 
 **1.** Se muestran avances, se debate sobre nuevas implementaciones de componentes para el fron end con Angular. 
 
@@ -71,7 +71,7 @@ Se realiza **daily**  donde se revisa que avances habían y se asignaron diferen
 
 # Reportes Scrum Master 16 de Junio 
 
-Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. https://drive.google.com/drive/folders/1lPlUlFsN8De5Lv8TipezjxfEakaHmK34.
+Se realiza **daily**  donde se revisa que avances habían y se asignaron diferentes tareas a nivel individual y grupal a los integrantes del grupo,  a continuación esta el nombre de la tarea. Se actualiza documento IEEE 830. 
 
 **1.** Se implementa código para el tema de los usuarios y token del lado de django, quedando funcional 
 
