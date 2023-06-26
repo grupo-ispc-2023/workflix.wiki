@@ -375,6 +375,10 @@ Definición de la Api Rest y los endpoints necesarios para las funcionalidades. 
 ## Principales inconvenientes
 Desvinculaciones de integrantes de equipos, tiempo de entrega acotado, escaso tiempo para resolver bugs, materiales de apoyo a destiempo, curva de aprendizaje distintas. 
 
+## Novedades del grupo
+
+Ausencia de integrantes desde Junio: ACUÑA, Natalin, CEBALLOS, Elías Rey, CALIGIURI, Andrea
+
 
 
 
