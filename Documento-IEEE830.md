@@ -377,8 +377,8 @@ Desvinculaciones de integrantes de equipos, tiempo de entrega acotado, escaso ti
 
 ## Novedades del grupo
 
--Comunicación oficial de bajas de integrantes: ACUÑA, Natalin, CALIGIURI Andrea. 
--Sin participación en ningún Sprint: Ceballos Elías Rey.
+* Comunicación oficial de bajas de integrantes: ACUÑA, Natalin, CALIGIURI Andrea. Participan sólo hasta Sprint 1
+* Sin participación en ningún Sprint: Ceballos Elías Rey.
 
 
 
